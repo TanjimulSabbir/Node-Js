@@ -1,0 +1,24 @@
+{
+  "name": "NamasteDev Nodejs Tutorial",
+  "version": "1.0.0",
+  "description": "This is complete nodejs tutorial.",
+  "keywords": [
+    "NodeJs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git remote add origin https://github.com/TanjimulSabbir/Node-Js.git"
+  },
+  "license": "ISC",
+  "author": "Tanjimul Islam Sabbir",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}
